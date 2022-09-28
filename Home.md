@@ -1,1 +1,75 @@
-Welcome to the Wits_Overflow wiki!
+# Overview
+
+"Wits overflow is not only a website it's a feeling for computer science developers". The wits overflow website is designed to allow access to qualitative and very well curated batch of answers. It features questions and answers on a wide range of topics in computer programming, people like  wits developers expose and discuss the problem they are facing with about software development and some other people answer to these questions.
+
+A user of the website is able create an account, use their credentials to log into the website and be able to access a dashboard after log in. Then a user is able to ask any question they like, to make things a bit easier, the user is able to add a caption to the question so that other users can easily find it with a simple search. A user is able to have their passwords hidden when typing it ahead of logging onto the website. 
+
+A user is able to view questions asked by other users and provide answers to those they think they know. They are also able to to mark an answer correct for a question of their own. A user is also able to view full details of questions to see the user who asked it and many other details. Lastly the user is able to view their profile page to see their personal information, and as the website is continue being developed, they would be able to edit their profile in later sprints.
+
+
+## High-level Outline
+### Sprint 1
+1. Need to allow creation of account
+ * Use google email account
+ * Use database to store user credentials
+
+2.Needs to allow log in
+ * Will use user credentials to log in
+ * Use firebase database for authentication
+
+3. Needs to be able to access  the database
+ * Use database to verify user then give access to dashboard.
+
+4. Needs to have a protected password
+ * Hide password with astericks both on the front end and database.
+
+5. Needs to be able to post a question
+ * Use database to store user questions
+ * Populate all questions asked by users
+
+### Sprint 2
+
+1. Needs to be able to answer a question
+ * Store user' answers in the database
+ 
+2. Needs to be able to view answers
+ * Get user' answers of questions from the database
+ * Populate them on the website
+
+3. Needs to mark answers to your question correct/incorrect
+ * Have a correct/incorrect tick
+
+4. Need to see full details of a questions
+ * Get user data, date, time of a question from the database
+ * Display the information on the website.
+
+5. Need to view profile page
+ * Display user's personal details on page
+ * Get information from the database
+
+Logical View: Class Diagram
+
+From the logical view of the diagram, we get to understand the functionality provided to the user. It decomposes the system into key abstraction namely classes and objects. And in this sprint we have the user class working with the other classes to achieve this sprint’s goal. The user class is able to access the details class when a user selects to see full details of a post.
+![Class Diagram drawio](https://user-images.githubusercontent.com/100839097/192772721-1f0ae5af-973a-44b6-be27-101d735a45f3.png)
+
+Development View: Component Diagram
+
+The development view is concerned with software administration from the point of view of the programmer. It focuses on the components, in this case that would be the website, database and server and how they connect to work together. When a user select a functionality, the website requests from the database using a server.
+![Component drawio](https://user-images.githubusercontent.com/100839097/192772951-bead1094-d19d-458c-9d8a-adf72119bf8a.png)
+
+Physical View: Deployment Diagram
+
+Deployment diagram models the physical artifacts on nodes. It explains the physical view, like where the website can be run and that could be a smartphone device or your computer.
+![Deployment drawio](https://user-images.githubusercontent.com/100839097/192773334-1773cbf4-f4c9-4cc3-8d63-9956cf13876c.png)
+
+Process View: Sequence Diagram
+
+The sequence diagram shows how components/objects in a system interact. It describes the process in terms of functionality when in use. Like when a user wants to view profile page.
+![SequenceDiagram drawio](https://user-images.githubusercontent.com/100839097/192773646-f1d2f792-b209-442e-9692-3f3208a825e6.png)
+
+Scenario: Use case Diagram
+
+Use case diagrams describe the system’s architecture through use case. 
+![UseCaseDiagram drawio](https://user-images.githubusercontent.com/100839097/192773764-4d3b33cb-9d81-4052-9649-139e29be5d56.png)
+
+
