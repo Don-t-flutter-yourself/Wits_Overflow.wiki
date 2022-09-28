@@ -13,7 +13,7 @@ A user is able to view questions asked by other users and provide answers to tho
  * Use google email account
  * Use database to store user credentials
 
-2.Needs to allow log in
+2. Needs to allow log in
  * Will use user credentials to log in
  * Use firebase database for authentication
 
