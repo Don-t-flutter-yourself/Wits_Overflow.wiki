@@ -6,6 +6,8 @@ A user of the website is able create an account, use their credentials to log in
 
 A user is able to view questions asked by other users and provide answers to those they think they know. They are also able to to mark an answer correct for a question of their own. A user is also able to view full details of questions to see the user who asked it and many other details. Lastly the user is able to view their profile page to see their personal information, and as the website is continue being developed, they would be able to edit their profile in later sprints.
 
+A user is able to vote for answers, whether they like an answer or not. In this case there is a like and dislike button for users to use as to show how they feel about certain answers. When a new user signs up, they are able to see the centered sign up page as well as a very appealing background. A user is also able to see a very visually appealing answer page, they are able to get drawn by it to stay on the website. Another thing a user is able to do is search for a certain question, we know that it's highly possible user might have the same questions, instead asking it multiple times, they are able to search for it and the answers related to it. Lastly for this sprint, a user is able to see relatable content on the dashboard such as frequently asked questions, recently asked questions/answer or just general information about the website.
+
 
 ## High-level Outline
 ### Sprint 1
@@ -73,3 +75,22 @@ Use case diagrams describe the system’s architecture through use case.
 ![UseCaseDiagram drawio](https://user-images.githubusercontent.com/100839097/192773764-4d3b33cb-9d81-4052-9649-139e29be5d56.png)
 
 
+### Sprint 3
+
+1. Needs to be able to vote answers.
+* Update database with new answer status.
+* Use thumbs up/down for voting.
+
+2. Needs to have a centered sign up page.
+* Change css file for sign up.
+* Adjust so it works for diffferent devices.
+
+3. Needs to have visually appealing answer page.
+* Use css features to add more appealing appearance.
+
+4. Needs to have search function.
+* Machine learning to learn already existing questions.
+
+5. Needs to have a more informative dashboard.
+* Get data from firebase database.
+* Display data on the dashboard.
