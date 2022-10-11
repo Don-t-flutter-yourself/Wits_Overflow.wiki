@@ -94,3 +94,33 @@ Use case diagrams describe the system’s architecture through use case.
 5. Needs to have a more informative dashboard.
 * Get data from firebase database.
 * Display data on the dashboard.
+
+Logical View: Class Diagram
+
+From the logical view of the diagram, we get to understand the functionality provided to the user. It decomposes the system into key abstraction namely classes and objects. And in this sprint we have the user class working with the other classes to achieve this sprint’s goal. The user class is able to access the dashboard class to find out more information about the website and questions that have been previously asked.
+![ClassDiagram3 drawio](https://user-images.githubusercontent.com/100839097/195011412-8cd9ca0e-643b-4ea6-bf13-8351de25673d.png)
+
+Development View: Component Diagram
+
+The development view is concerned with software administration from the point of view of the programmer. It focuses on the components, in this case that would be the website, database and server and how they connect to work together. When a user select a functionality, the website requests from the database using a server.
+![Component drawio](https://user-images.githubusercontent.com/100839097/195011550-23f94966-833e-4653-92f2-e6579172d1a6.png)
+
+Physical View: Deployment Diagram
+
+Deployment diagram models the physical artifacts on nodes. It explains the physical view, like where the website can be run and that could be a smartphone device or your computer.
+![Deployment drawio](https://user-images.githubusercontent.com/100839097/195011740-9a5b4e76-4e33-4d61-95f5-340f75507871.png)
+
+Process View: Sequence Diagram
+
+The sequence diagram shows how components/objects in a system interact. It describes the process in terms of functionality when in use, An example would be when a user searches for a question on the previously answered questions, the sequence describes the steps taken to achieve that.
+![SequenceDiagram3 drawio](https://user-images.githubusercontent.com/100839097/195012110-3c465410-a1b7-4a15-a194-a7ad8d063b05.png)
+
+Scenario: Use case Diagram
+
+Use case diagrams describe the system’s architecture through use case. 
+![UseCase3 drawio](https://user-images.githubusercontent.com/100839097/195012246-4ec530e6-6585-4597-856a-660bbf936e01.png)
+
+
+
+
+
