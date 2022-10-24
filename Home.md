@@ -8,6 +8,8 @@ A user is able to view questions asked by other users and provide answers to tho
 
 A user is able to vote for answers, whether they like an answer or not. In this case there is a like and dislike button for users to use as to show how they feel about certain answers. When a new user signs up, they are able to see the centered sign up page as well as a very appealing background. A user is also able to see a very visually appealing answer page, they are able to get drawn by it to stay on the website. Another thing a user is able to do is search for a certain question, we know that it's highly possible user might have the same questions, instead asking it multiple times, they are able to search for it and the answers related to it. Lastly for this sprint, a user is able to see relatable content on the dashboard such as frequently asked questions, recently asked questions/answer or just general information about the website.
 
+The website is almost done at this point, just a few things to add. A small feature we added was that users should be able to select a category when they post a question so that it is easier for users to find questions they are looking for. Now that the category feature has been added, users should also be able to search and view questions by it. It saves so much time as you can just select the "Math" category for example and it will show the questions related to it. Lastly users should be able to add friends to their friends list, a request should be sent to a friend you are trying to add and they should be able to accept it. And as we have implemented the add friend feature, users should be able to also view their friends list on the friends page.
+
 
 ## High-level Outline
 ### Sprint 1
