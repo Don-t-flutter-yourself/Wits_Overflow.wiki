@@ -80,3 +80,31 @@
 * As a user I can view my dashboard to see relatable content.
 ### Acceptance Test
 * Given I am a user, when I view my dashboard I should see relatable content such as recently asked questions.
+
+
+# Sprint 4
+
+### User Story 1
+* As a user I select a category when I post a question.
+### User Acceptance
+* Given I am a logged in user, when I post a question I should be able to choose a category.
+
+### User Story 2
+* As a user I can search for questions by categories.
+### User Acceptance
+* Given I am a user, when I search a category I should see questions under it.
+
+### User Story 3
+* As a user I can view questions by category.
+### Acceptance Test
+* Given I am a registered user of the website, when I select a category I should see questions related to it.
+
+### User Story 4
+* As a user I can add a friend.
+### Acceptance Test
+* Given I am a user with access to the website, when I click add friend they should receive a request notification.
+
+### User Story 5
+* As a user I should be able to view my friends list.
+### Acceptance Test
+* Given I am a user of the website, when I view my friends list I should be able to see friends I have added.
