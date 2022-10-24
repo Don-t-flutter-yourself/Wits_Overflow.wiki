@@ -150,3 +150,36 @@ Use case diagrams describe the system’s architecture through use case.
 * Display them on the friends page.
 
 
+Logical View: Class Diagram
+
+From the logical view of the diagram, we get to understand the functionality provided to the user. It decomposes the system into key abstraction namely classes and objects. And in this sprint we have the user class working with the other classes to achieve this sprint’s goal. The user class is able to access the friendlist class to get more information about friends that a user has.
+![ClassDiagram4- drawio](https://user-images.githubusercontent.com/100839097/197503734-3f49f2f5-4b72-4415-b64f-f93bbdb1f696.png)
+
+
+Development View: Component Diagram
+
+The development view is concerned with software administration from the point of view of the programmer. It focuses on the components, in this case that would be the website, database and server and how they connect to work together. When a user select a functionality, the website requests from the database using a server.
+![Component drawio](https://user-images.githubusercontent.com/100839097/197503857-2bb71b30-936c-4575-8f1f-38c2dd961052.png)
+
+
+Physical View: Deployment Diagram
+
+Deployment diagram models the physical artifacts on nodes. It explains the physical view, like where the website can be run and that could be a smartphone device or your computer.
+![Deployment drawio](https://user-images.githubusercontent.com/100839097/197503943-dd4e8920-b32e-4f66-a633-a814c100e3a7.png)
+
+
+Process View: Sequence Diagram
+
+The sequence diagram shows how components/objects in a system interact. It describes the process in terms of functionality when in use, An example would be when a user searches for a question by a category on the previously answered questions, the sequence describes the steps taken to achieve
+![SequenceDiagram4 drawio](https://user-images.githubusercontent.com/100839097/197504233-e7070db5-61c2-4278-b800-edb22e3d41c2.png)
+ that.
+
+
+Scenario: Use case Diagram
+
+Use case diagrams describe the system’s architecture through use case.
+![UseCase4 drawio](https://user-images.githubusercontent.com/100839097/197504296-100dea0a-718b-4432-8060-14e508de28c1.png)
+
+
+
+
