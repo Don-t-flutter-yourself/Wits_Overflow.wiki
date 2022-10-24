@@ -123,7 +123,7 @@ Use case diagrams describe the system’s architecture through use case.
 ![UseCase3 drawio](https://user-images.githubusercontent.com/100839097/195012246-4ec530e6-6585-4597-856a-660bbf936e01.png)
 
 
-###Sprint 4
+### Sprint 4
 
 1. Needs to be able to choose a category when posting a question.
 
