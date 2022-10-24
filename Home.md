@@ -123,6 +123,30 @@ Use case diagrams describe the system’s architecture through use case.
 ![UseCase3 drawio](https://user-images.githubusercontent.com/100839097/195012246-4ec530e6-6585-4597-856a-660bbf936e01.png)
 
 
+###Sprint 4
 
+1. Needs to be able to choose a category when posting a question.
+
+* Have dropdown with different categories.
+
+2. Needs to be able to search by category.
+
+* Machine learning to learn about already existing categories.
+
+3. Needs to be able to view by categories.
+
+* Group questions by categories.
+* Get the questions from the database.
+* Display them on the posts page.
+
+4. Needs to be able to add friend.
+
+* Send request link to friend.
+* Show notification that a friend wants to add a user.
+
+5. Needs to be able to view friends list.
+
+* Get friends saved on the database.
+* Display them on the friends page.
 
 
